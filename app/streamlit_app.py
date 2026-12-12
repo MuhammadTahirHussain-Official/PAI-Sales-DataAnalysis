@@ -41,6 +41,7 @@ business = [
     st.Page("views/mgr_dashboard.py", title="Store overview", url_path="manager"),
     st.Page("views/mgr_products.py", title="Product calendar", url_path="manager-products"),
     st.Page("views/mgr_insights.py", title="Insights and actions", url_path="manager-insights"),
+    st.Page("views/mgr_forecast.py", title="Sales forecast", url_path="manager-forecast"),
 ]
 page = st.navigation([start] + technical + business, position="hidden")
 theme.top_menu(start, technical, business)

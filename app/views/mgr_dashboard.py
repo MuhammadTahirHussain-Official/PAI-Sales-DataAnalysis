@@ -14,6 +14,8 @@ from lib.theme import fmt
 theme.page_title("Business overview", "Your <em>store</em>",
                  "Choose a month to see how this store did, in plain words.")
 store, per, name = m.picker()
+if st.button("Predict next month", icon=":material/trending_up:"):
+    st.switch_page("views/mgr_forecast.py")
 rows, days = m.store_rows(store), m.store_days(store)
 now, last = rows[rows["month"] == per], rows[rows["month"] == per - 1]
 n_days, n_prev = now["date"].nunique(), last["date"].nunique()
